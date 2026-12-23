@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/pseudo-exp%2D/blob/86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb/section%201/PseudoExpSection1/Universal.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -17,7 +18,7 @@ intended theories of Section 1 are the universal parts of complete theories (`un
 axiomatize them by the cited results of van den Dries, Macintyre and Marker.
 -/
 
-public section
+@[expose] public section
 
 namespace PseudoExp.Section1
 

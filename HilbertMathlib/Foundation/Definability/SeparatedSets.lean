@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/SeparatedSets.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -10,7 +11,7 @@ public import Mathlib.Data.Set.Finite.Basic
 /-! Boolean combinations and projections of residue and value conditions
 in the proof of Lemma 2.29. -/
 
-public section
+@[expose] public section
 
 namespace GeneralizedEuler.Section2
 

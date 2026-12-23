@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/BlockSign.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -17,7 +18,7 @@ coordinates by the block exchange of `Fin (k + l)`; its sign is `(-1)^{kl}`
 Definition 3.14.
 -/
 
-public section
+@[expose] public section
 
 namespace IntegrationTCVF.Section3
 

@@ -2,6 +2,7 @@
 Extracted from https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/WeightedCuts.lean
 (generic core: source lines 28-222; the remaining declarations stay in
 integration-in-TCVF). Public declarations and hypotheses are preserved.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -22,7 +23,7 @@ and by the `Q_a`, each product of two nonempty atoms lies in exactly one `P_a ×
 is a sum over pairs of atoms.
 -/
 
-public section
+@[expose] public section
 
 namespace IntegrationTCVF.Section3
 

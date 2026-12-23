@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/OminimalCuts.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -8,7 +9,7 @@ public import HilbertMathlib.Foundation.ModelTheory.PowerBounded
 
 /-! The unary cut calculation used before Theorem 2.16. -/
 
-public section
+@[expose] public section
 
 namespace GeneralizedEuler.Section2
 

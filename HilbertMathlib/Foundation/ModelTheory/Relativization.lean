@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/pseudo-exp%2D/blob/86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb/section%202/PseudoExpSection2/Relativize.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -22,7 +23,7 @@ holds in `M` exactly when the sentence holds in `S` (`model_relativizeMap_iff`).
 The construction does not depend on the paper; it is stated for arbitrary languages.
 -/
 
-public section
+@[expose] public section
 
 namespace PseudoExp.Section2
 

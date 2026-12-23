@@ -6926,10 +6926,11 @@
       "family": "Unary o-minimality and power boundedness",
       "target_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded",
       "target_path": "HilbertMathlib/Foundation/ModelTheory/PowerBounded.lean",
-      "extracted_sha256": "7540b986ef8a60eddf03282054464f54eb47a5d89e5e077eef2e921b52f746ce",
+      "extracted_sha256": "abbf838a72d1e3b1cdf4f22a3c842f98e557fc4257062fa8a36be8a3b87dcc74",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/PowerBounded.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -6940,10 +6941,11 @@
       "family": "Unary o-minimality and power boundedness",
       "target_module": "HilbertMathlib.Foundation.ModelTheory.OminimalCuts",
       "target_path": "HilbertMathlib/Foundation/ModelTheory/OminimalCuts.lean",
-      "extracted_sha256": "f5dca1b5ddbdf769ad2767fc5275dea39c45712cc56b7c7ba2c0dc29052b0fc1",
+      "extracted_sha256": "47851ef3b8434d6cbb6e0c0fc4126ca2afee8c150795c60b5f6d510e40f18d41",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/OminimalCuts.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -6954,10 +6956,11 @@
       "family": "Separated sets and split definability",
       "target_module": "HilbertMathlib.Foundation.Definability.SeparatedSets",
       "target_path": "HilbertMathlib/Foundation/Definability/SeparatedSets.lean",
-      "extracted_sha256": "489603262755b0cee41cf449b1dc16b1544ed312c0926960fb55aff3aa1d1a9a",
+      "extracted_sha256": "58f4e61b7dbd404eae8812be6ac21333e16b98c6db3ef25361e99cf2e95170ea",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/SeparatedSets.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -6968,10 +6971,11 @@
       "family": "Separated sets and split definability",
       "target_module": "HilbertMathlib.Foundation.Definability.SplitDefinability",
       "target_path": "HilbertMathlib/Foundation/Definability/SplitDefinability.lean",
-      "extracted_sha256": "1ff516769420c18fdcba68e7230725c27d647d71bcdab0c1b0e3bc31e320cdd2",
+      "extracted_sha256": "8615841e63069bbe89683351d97ddf6bb2296edb9d519c47355d8a9c051d9671",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/SplitDefinability.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -6982,10 +6986,11 @@
       "family": "Coordinate projection dimension",
       "target_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension",
       "target_path": "HilbertMathlib/Foundation/Topology/ProjectionDimension.lean",
-      "extracted_sha256": "33492355b6a96a14a3dfd6f3edcd5f0360e1ac0ce4a0c2ef87f0a3e4e8289662",
+      "extracted_sha256": "a34c14866e490617aa6774930d015e7e5bf365ef3efae2f998c154b6f280c49a",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/Dimension.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -6996,10 +7001,11 @@
       "family": "Coordinate projection dimension",
       "target_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot",
       "target_path": "HilbertMathlib/Foundation/Topology/ProjectionDimensionWithBot.lean",
-      "extracted_sha256": "093e36621d83e01ad7aa3843f72065843ab76179abecdd1290a077c0b6e6dd23",
+      "extracted_sha256": "99654dcd0be4b067396b9475d10e9234c3cee248a6ef9169f63c43a3b12c037c",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/DimensionWithBot.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "generalized-Euler",
@@ -7010,10 +7016,11 @@
       "family": "Coordinate projection dimension",
       "target_module": "HilbertMathlib.Foundation.Topology.ProjectionTopology",
       "target_path": "HilbertMathlib/Foundation/Topology/ProjectionTopology.lean",
-      "extracted_sha256": "69de8dbd3a4469fd78a91acec0efa25dcedf90b318ba18f843d477922989a7bb",
+      "extracted_sha256": "5f45ed40eb908d8e54a8de6ebf94ddefdc49c0ae1bd4acc5ee03ab1f55022e51",
       "source_commit": "fc88d5f750fe0d29e71ce1a211514256ac0e4ada",
       "source_url": "https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/ProjectionTopology.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "pseudo-exp-",
@@ -7024,10 +7031,11 @@
       "family": "Universal fragments and relativization",
       "target_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment",
       "target_path": "HilbertMathlib/Foundation/ModelTheory/UniversalFragment.lean",
-      "extracted_sha256": "efd9870aa7db58070f3945aaa2b6b98f68a7fe7c1d51b3aeb4ea9ee560c7dbbf",
+      "extracted_sha256": "6e41ec312945c9b6fefc7bd69bb9a54d070deea612c3b0dfc8a1351d7664e5e6",
       "source_commit": "86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb",
       "source_url": "https://github.com/daviddhilbert/pseudo-exp-/blob/86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb/section%201/PseudoExpSection1/Universal.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "pseudo-exp-",
@@ -7038,10 +7046,11 @@
       "family": "Universal fragments and relativization",
       "target_module": "HilbertMathlib.Foundation.ModelTheory.Relativization",
       "target_path": "HilbertMathlib/Foundation/ModelTheory/Relativization.lean",
-      "extracted_sha256": "0979751f4a404f44858466d500ccda1d5be6fdb8df08cd239fa38ac41561b28e",
+      "extracted_sha256": "5d3cc9deed85f0a45d6133cdae1c61cdd0fad744a79eed7ce3c8d86db70e7220",
       "source_commit": "86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb",
       "source_url": "https://github.com/daviddhilbert/pseudo-exp-/blob/86825dbfd9b6ddf483b36f1f9be637bd59dcc4fb/section%202/PseudoExpSection2/Relativize.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "integration-in-TCVF",
@@ -7052,10 +7061,11 @@
       "family": "Euler integration of constructible functions",
       "target_module": "HilbertMathlib.Foundation.Euler.EulerIntegration",
       "target_path": "HilbertMathlib/Foundation/Euler/EulerIntegration.lean",
-      "extracted_sha256": "569d46d9afe2ee1ae8d31e9240ada68b4e0aa1f1b67bec430a09117b1bb13765",
+      "extracted_sha256": "1f4b909329d76f22d5bcfb376594f2cc660df113cfde1db04d3618becec02eb6",
       "source_commit": "0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574",
       "source_url": "https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/EulerIntegration.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "integration-in-TCVF",
@@ -7066,10 +7076,11 @@
       "family": "Tensor products of graded rings",
       "target_module": "HilbertMathlib.Foundation.Grading.GradedTensor",
       "target_path": "HilbertMathlib/Foundation/Grading/GradedTensor.lean",
-      "extracted_sha256": "4f47bffbdd422df611728a917eeeccdcb02ac87e7cff1d01c886a15bce230d19",
+      "extracted_sha256": "f231fe15d39b437429ddd269e8f221997878c73c42724c63140662da0e7cfb07",
       "source_commit": "0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574",
       "source_url": "https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/GradedTensor.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "integration-in-TCVF",
@@ -7080,7 +7091,7 @@
       "family": "Finite additivity over rectangle partitions",
       "target_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity",
       "target_path": "HilbertMathlib/Foundation/FiniteSets/RectanglePartitionAdditivity.lean",
-      "extracted_sha256": "ae2ce797d53e00628998df822415600d5d551947c46e66d1bfc0ec98b504dba5",
+      "extracted_sha256": "5dab5df591b59905ace8f9f8da040691d60549df01d85e1a5c7dd5e638535cc2",
       "source_commit": "0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574",
       "source_url": "https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/WeightedCuts.lean",
       "batch": "2026-12-22-tier1",
@@ -7089,7 +7100,8 @@
           28,
           222
         ]
-      ]
+      ],
+      "exposed_definitions": true
     },
     {
       "repo": "pseudo-exp-",
@@ -7156,10 +7168,11 @@
       "family": "Sign of a block permutation",
       "target_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign",
       "target_path": "HilbertMathlib/Foundation/FiniteCoordinates/BlockSign.lean",
-      "extracted_sha256": "adc32994e03e668a1cdd6e419173c7acf83a4bfc2b161e84dd8d6249403c3aae",
+      "extracted_sha256": "f712238c11124ddacd86f26b91b5fecd428b01ecbf269cbed0251f6fb8566773",
       "source_commit": "0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574",
       "source_url": "https://github.com/daviddhilbert/integration-in-TCVF/blob/0827776d4c4939e04f30af135eddb7817f4f28964cc9a5cb3091706e6fb7e574/section%203/TCVFSection3/BlockSign.lean",
-      "batch": "2026-12-22-tier1"
+      "batch": "2026-12-22-tier1",
+      "exposed_definitions": true
     },
     {
       "repo": "Fourier-ACVF",

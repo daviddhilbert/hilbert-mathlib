@@ -142,6 +142,7 @@ Three modules are generic cores split from mixed files (`WeightedCuts`,
 `BaseChangeDimension`, `ContactSimplicial`); the last makes two private
 declarations public, `ratOpenSpan` and `ratCone_subdivision`. Four further
 modules have narrower imports than their sources. Two have reworded
-module descriptions (`RelativeAlgebraicClosure`, `RationalGordan`). All full types and axioms were
+module descriptions (`RelativeAlgebraicClosure`, `RationalGordan`). The modules that
+use the module system expose their definitions (`@[expose] public section`). All full types and axioms were
 compared with the originals, compiled from the published sources. The source
 repositories keep their own copies until their consumers are migrated.

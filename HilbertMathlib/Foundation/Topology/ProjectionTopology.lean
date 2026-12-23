@@ -1,6 +1,7 @@
 /-
 Extracted from https://github.com/daviddhilbert/generalized-Euler/blob/fc88d5f750fe0d29e71ce1a211514256ac0e4ada/section%202/Section2/ProjectionTopology.lean
 Public declarations and hypotheses are preserved. Original source notices follow.
+Definitions are exposed to importing modules (`@[expose]`).
 -/
 module
 
@@ -11,7 +12,7 @@ public import Mathlib.SetTheory.Cardinal.Finite
 /-! Comparing projection dimensions through coordinatewise open
 embeddings. -/
 
-public section
+@[expose] public section
 
 noncomputable section
 
