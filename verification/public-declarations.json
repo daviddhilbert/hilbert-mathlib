@@ -25222,5 +25222,3461 @@
     "source_path": "section 4/PositiveIdealDegreeZero.lean",
     "old_module": "section 4.PositiveIdealDegreeZero",
     "new_module": "HilbertMathlib.Foundation.Coaction.PositiveIdealDegreeZero"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.PositiveField",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.fieldGraph",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.powerGraph",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.IsPowerBoundedOver",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.IsPowerBounded",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.powerBound_over_larger_base",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.IsUnaryCell",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.IsOMinimal",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/PowerBounded.lean",
+    "old_module": "Section2.PowerBounded",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.PowerBounded"
+  },
+  {
+    "kind": "inductive",
+    "name": "GeneralizedEuler.Section2.UnaryCellCode",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/OminimalCuts.lean",
+    "old_module": "Section2.OminimalCuts",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.OminimalCuts"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.UnaryCellCode.asSet",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/OminimalCuts.lean",
+    "old_module": "Section2.OminimalCuts",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.OminimalCuts"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.UnaryCellCode.mem_iff_of_sameCut",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/OminimalCuts.lean",
+    "old_module": "Section2.OminimalCuts",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.OminimalCuts"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.mem_cellUnion_iff_of_sameCut",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/OminimalCuts.lean",
+    "old_module": "Section2.OminimalCuts",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.OminimalCuts"
+  },
+  {
+    "kind": "inductive",
+    "name": "GeneralizedEuler.Section2.SeparatedSets",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.rect",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.univ",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.union",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.inter",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.compl",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.image",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.preimage",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.finite_snd_of_functional",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.finite_fst_of_functional",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SeparatedSets.slice",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SeparatedSets.lean",
+    "old_module": "Section2.SeparatedSets",
+    "new_module": "HilbertMathlib.Foundation.Definability.SeparatedSets"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.SplitAssignment",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.splitRelabel",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.splitApply",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.splitTermGraph",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.coordinateTermGraph",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.SplitDefinable",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.inter",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.compl",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.leftCylinder",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.rightCylinder",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_pair",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.iInter",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.preimage_relabel",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_piecewise",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.image_relabel",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.definable_coordinate_eq",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.coordinate_eq",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_coordinate",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_relabel",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.definable_coordinate_eq_param",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.coordinateTermGraph_const",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_constant",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.preimage_splitApply",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.SplitDefinable.graph_comp",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/SplitDefinability.lean",
+    "old_module": "Section2.SplitDefinability",
+    "new_module": "HilbertMathlib.Foundation.Definability.SplitDefinability"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.coordinateProjection",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.HasInteriorProjection",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.projectionDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.sortedFiber",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.vfDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.le_projectionDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.projectionDimension_le_iff",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.projectionDimension_mono",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.projectionDimension_fiber_le_vfDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.hasInteriorProjection_zero",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.hasInteriorProjection_projectionDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.exists_nonempty_fiber_projectionDimension_eq_vfDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.exists_fiber_projectionDimension_eq_vfDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.vfDimension_eq_max_fiber_rank",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.exists_embedding_with_piecewise_projection_graph",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.exists_embedding_of_piecewise_projection",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.fiber_hasInteriorProjection_of_chart",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/Dimension.lean",
+    "old_module": "Section2.Dimension",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimension"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.dimensionWithBot",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.dimensionWithBot_empty",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.dimensionWithBot_of_nonempty",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.dimensionWithBot_eq_bot_iff",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.projectionDimensionWithBot",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "abbrev",
+    "name": "GeneralizedEuler.Section2.vfDimensionWithBot",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.projectionDimensionWithBot_eq_coe_iff",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.projectionDimensionWithBot_union_le",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.vfDimensionWithBot_attained",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/DimensionWithBot.lean",
+    "old_module": "Section2.DimensionWithBot",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionDimensionWithBot"
+  },
+  {
+    "kind": "def",
+    "name": "GeneralizedEuler.Section2.finiteTupleProjectionDimension",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/ProjectionTopology.lean",
+    "old_module": "Section2.ProjectionTopology",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionTopology"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.finiteTupleProjectionDimension_fin",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/ProjectionTopology.lean",
+    "old_module": "Section2.ProjectionTopology",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionTopology"
+  },
+  {
+    "kind": "theorem",
+    "name": "GeneralizedEuler.Section2.finiteTupleProjectionDimension_image_of_dense_regions",
+    "source_repo": "generalized-Euler",
+    "source_path": "section 2/Section2/ProjectionTopology.lean",
+    "old_module": "Section2.ProjectionTopology",
+    "new_module": "HilbertMathlib.Foundation.Topology.ProjectionTopology"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section1.not_isUniversal_completeTheory",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section1.isUniversal_alls",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section1.univTheory",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "instance",
+    "name": "PseudoExp.Section1.model_univTheory",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section1.univTheory_subset_completeTheory",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section1.realize_of_univTheory",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 1/PseudoExpSection1/Universal.lean",
+    "old_module": "PseudoExpSection1.Universal",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.UniversalFragment"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section2.relativizeMap",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 2/PseudoExpSection2/Relativize.lean",
+    "old_module": "PseudoExpSection2.Relativize",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.Relativization"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section2.realize_onTerm_val",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 2/PseudoExpSection2/Relativize.lean",
+    "old_module": "PseudoExpSection2.Relativize",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.Relativization"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section2.realize_relativizeMap",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 2/PseudoExpSection2/Relativize.lean",
+    "old_module": "PseudoExpSection2.Relativize",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.Relativization"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section2.model_relativizeMap_iff",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 2/PseudoExpSection2/Relativize.lean",
+    "old_module": "PseudoExpSection2.Relativize",
+    "new_module": "HilbertMathlib.Foundation.ModelTheory.Relativization"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.ite_pos_eq",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.ite_neg_eq",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.dite_pos_eq",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.dite_neg_eq",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.definable_biUnion_of_mem",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.eulerFiber",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "structure",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.IsConstructible",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.mono",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.const",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.indicator",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.definable_level\u2082",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.comb",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.add",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.mul",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.neg",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.smul",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.finset_sum",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsConstructible.comp",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.chi_biUnion",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_eq_sum",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_partition",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_add",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_smul",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_neg",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_finset_sum",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_indicator",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_const_indicator",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_comp_equiv",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.fiberIntegral_constructible",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.integral_sum_elim",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.EulerCharacteristic.chi_singleton",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/EulerIntegration.lean",
+    "old_module": "TCVFSection3.EulerIntegration",
+    "new_module": "HilbertMathlib.Foundation.Euler.EulerIntegration"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.Grading.coe_comp_map",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.Grading.mem_iSup_iff_exists_directSum",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.Grading.mem_of_map_mem",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.Grading.isInternal_and_bijOn",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.tensorGrading",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.tmul_mem_tensorGrading",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "instance",
+    "name": "IntegrationTCVF.Section3.tensorGrading_gradedMonoid",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.mem_iSup_tensorGrading",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.tensorGrading_mapsTo",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.tensorGrading_map_mapsTo",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "structure",
+    "name": "IntegrationTCVF.Section3.IsGradedIso",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.IsGradedIso.componentEquiv",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.IsGradedIso.coe_componentEquiv",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/GradedTensor.lean",
+    "old_module": "TCVFSection3.GradedTensor",
+    "new_module": "HilbertMathlib.Foundation.Grading.GradedTensor"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.gridAtom",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.gridAtom_disjoint",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.gridPattern",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.mem_gridAtom_pattern",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.sum_of_additive",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.gridAtom_good",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.grid_additive",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/WeightedCuts.lean",
+    "old_module": "TCVFSection3.WeightedCuts",
+    "new_module": "HilbertMathlib.Foundation.FiniteSets.RectanglePartitionAdditivity"
+  },
+  {
+    "kind": "inductive",
+    "name": "PseudoExp.Section4.DimEuler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.add",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.zero_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.one_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.add_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.mul_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.dim",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.eulerFun",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.euler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.euler_zero'",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.euler_fin",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.euler_pos",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.dim_zero'",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.dim_fin",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.dim_pos",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.ext_dim_euler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.dim_add",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.dim_mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.eq_zero_iff_dim",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.ofNat",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.ofNat_injective",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.euler_ofNat",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.ofNat_add",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.ofNat_mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.ofNatHom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.range_ofNat",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "inductive",
+    "name": "PseudoExp.Section4.DimEuler2",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.add",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.zero_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.one_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.add_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.mul_def",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.cases4",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.eulerFun",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.euler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.ofDEHom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/DimEuler.lean",
+    "old_module": "PseudoExpSection4.DimEuler",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEuler"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.add_eq_zero_iff'",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.euler_eq_of_natDegree_zero",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.gEuler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.gEuler_C",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.gEuler_monomial",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.natDegree_add_dimEuler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.natDegree_mul_dimEuler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.ofDE_add_dom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.dom_add_ofDE",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.dom_add_dom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.ofDE_add_ofDE",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.ofDE_mul_ofDE",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.ofDE_mul_dom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.dom_mul_dom",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.toDE2Fun",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.toDE2Fun_of_natDegree_eq_zero",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.toDE2Fun_of_natDegree_pos",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.gEuler_of_natDegree_eq_zero",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.toDE2",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.toDE2_apply",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.toDE2_surjective",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.toDE2_eq_iff",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.ispCon",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.ispQuotEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GradedAlg.lean",
+    "old_module": "PseudoExpSection4.GradedAlg",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGradedAlgebra"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.groupEquivOfFactor",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.addHom_eq",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.groupEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.groupEquiv_of",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.addHom_eq",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.groupEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.groupEquiv_of",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/Groupification.lean",
+    "old_module": "PseudoExpSection4.Groupification",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupification"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.commRingOfAddEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.ringEquivOfAddEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.ringEquivOfAddEquiv_apply",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.mul_eq_of_addEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.one_eq_of_addEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.of_mul_of",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.of_one",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler.ringEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.of_mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler.of_one",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.DimEuler2.ringEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.of_mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.DimEuler2.of_one",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.polyEuler",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.polyEuler_monomial",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.polyEuler_surjective",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.polyEuler_factor",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.polyGroupEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.polyGroupEquiv_of",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "PseudoExp.Section4.polyRingEquiv",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.poly_of_mul",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "theorem",
+    "name": "PseudoExp.Section4.poly_of_one",
+    "source_repo": "pseudo-exp-",
+    "source_path": "section 4/PseudoExpSection4/GroupRing.lean",
+    "old_module": "PseudoExpSection4.GroupRing",
+    "new_module": "HilbertMathlib.Foundation.Grothendieck.DimEulerGroupRing"
+  },
+  {
+    "kind": "def",
+    "name": "IntegrationTCVF.Section3.blockSwap",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.blockSwap_castAdd",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.blockSwap_natAdd",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.finRotate_val",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.finRotate_pow_val",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.finRotate_pow_val'",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.blockSwap_eq_pow",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "theorem",
+    "name": "IntegrationTCVF.Section3.sign_blockSwap",
+    "source_repo": "integration-in-TCVF",
+    "source_path": "section 3/TCVFSection3/BlockSign.lean",
+    "old_module": "TCVFSection3.BlockSign",
+    "new_module": "HilbertMathlib.Foundation.FiniteCoordinates.BlockSign"
+  },
+  {
+    "kind": "structure",
+    "name": "FourierSection5.Bdd.RelChart",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection5.Bdd.RelChart.delta",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection5.Bdd.RelChart.AtPrime",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection5.Bdd.RelChart.Contains",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection5.Bdd.RelChart.zero_of_contains",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection5.Bdd.exists_chart_at_prime",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection5.Bdd.exists_finite_atlas",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 5/FourierSection5/QuestionCChartAlgebra.lean",
+    "old_module": "FourierSection5.QuestionCChartAlgebra",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.TriangularCharts"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.tuplePoint",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.algebraPoint",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.tuplePoint_algHom",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.points_separate_zero",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.points_separate",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basic_constructible_point",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.constructible_point",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.constructible_eq_of_points",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.points_isUnit",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleIdeal",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "abbrev",
+    "name": "SpecializingHK.PaperIII.Section4.BasicClosedCoordinateRing",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "abbrev",
+    "name": "SpecializingHK.PaperIII.Section4.BasicConstructibleCoordinateRing",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicClosedCoordinate_reduced",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleCoordinate_reduced",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleCoordinate_finiteType",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleRingHom",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleCoordinateMap",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleCoordinateMap_equation",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleCoordinateMap_denominator",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructiblePoint_mem",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleScheme",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleScheme_isReduced",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleInclusion",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleInclusion_isImmersion",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleInclusion_range",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleData_isConstructible",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicConstructibleRingHom_isUnit_of_subset",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.polynomialGraphMap",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.principalGraphSection",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.graphLocalizationLift",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.principalGraphSection_square",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.rational_graph_projection_isImmersion",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.rationalTupleEquationSet",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.rationalSpectrumGraphData",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.rationalSpectrumGraphData_point",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.inverseRationalSpectrumGraphData",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.inverseRationalSpectrumGraphData_denominator",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.inverseRationalSpectrumGraphData_equation",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.inverseRationalSpectrumGraphData_point",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphLeft",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphRight",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphMap_eq",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphMap_swap_eq",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphLeft_rational_relations",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphLeft_isImmersion",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphRight_rational_relations",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.basicGraphRight_isImmersion",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/RationalGraphsAux1.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.RationalGraphsAux1",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.ConstructiblePoints"
+  },
+  {
+    "kind": "abbrev",
+    "name": "SpecializingHK.PaperIII.Section4.Lam",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.Lam.L",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.Lam.L_add",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.Lam.L_zero",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.Lam.algebraMap_X",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "abbrev",
+    "name": "SpecializingHK.PaperIII.Section4.KRm",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.of",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.exists_decomp",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.sum_eq_zero_iff",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.of_eq_zero_iff",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.map",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.map_of",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KRm.eq_zero_of_map",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "abbrev",
+    "name": "SpecializingHK.PaperIII.Section4.KR",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KR.\u03b9",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L_add",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L_one",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L_natCast",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L_mul_L_neg",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.L_inv_pow",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.rootsHom",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.rootsHom_spec",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.rootsHom_unique",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KR.lift",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.lift_\u03b9",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.lift_L",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.hom_ext",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "def",
+    "name": "SpecializingHK.PaperIII.Section4.KR.map",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.map_\u03b9",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section4.KR.map_L",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 4/SpecializingHK/PaperIII/Section4/Roots.lean",
+    "old_module": "SpecializingHK.PaperIII.Section4.Roots",
+    "new_module": "HilbertMathlib.Foundation.Algebra.RationalPowers"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.gordan_alternative",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/ValueMaps.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.ValueMaps",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalGordan"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.exists_hom_pos",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/ValueMaps.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.ValueMaps",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalGordan"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.exists_hom_pos_odd",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/ValueMaps.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.ValueMaps",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalGordan"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.finiteDimensional_algebraicClosure_of_fg",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/FieldAux.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.FieldAux",
+    "new_module": "HilbertMathlib.Foundation.FieldTheory.RelativeAlgebraicClosure"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.isDomain_tensorProduct_algebraicClosure",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/FieldAux.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.FieldAux",
+    "new_module": "HilbertMathlib.Foundation.FieldTheory.RelativeAlgebraicClosure"
+  },
+  {
+    "kind": "theorem",
+    "name": "SpecializingHK.PaperIII.Section5.quadratic_dichotomy",
+    "source_repo": "specializing-HK",
+    "source_path": "formalization/paper III/section 5/SpecializingHK/PaperIII/Section5/FieldAux.lean",
+    "old_module": "SpecializingHK.PaperIII.Section5.FieldAux",
+    "new_module": "HilbertMathlib.Foundation.FieldTheory.RelativeAlgebraicClosure"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.det_eq",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mul_apply'",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.inv_apply_00",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.inv_apply_01",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.inv_apply_10",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.inv_apply_11",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.one_apply_00",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.one_apply_01",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.one_apply_10",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.one_apply_11",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.mk",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mk_00",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mk_01",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mk_10",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mk_11",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.ext_iff'",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.wSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.negOneSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.wSL_mul_wSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.diagSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.unipSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.unipOppSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.borelSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.borelOppSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.diagSL_le_borelSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.unipSL_le_borelSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.diagSL_le_borelOppSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.unipOppSL_le_borelOppSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.diag_corner_ne_zero",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.diag_corner_ne_zero'",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_borelSL_iff",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_borelOppSL_iff",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_add_le_one",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_mul_le_one",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_mul_lt_one_left",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_mul_lt_one_right",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.intSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.iwahoriSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.iwahoriSL_le_intSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.negOneSL_mem",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.wSL_mem_intSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.iwasawa",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.conj_apply_01",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.conj_apply_10",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.wSL_mem_normalizer",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.diagElt",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_normalizer_diagSL_iff",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.coordsSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.secSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.coordsSL_secSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.corner_eq",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.coordsSL_injOn",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.secSL_coordsSL",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.eq_of_corner_zero",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_one_add_eq_one",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.v_eq_one_of_mul",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_iwahoriSL_iff",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_intSL_iff_of_unit",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.mem_intSL_iff_of_max",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.phiK''",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.psiK''",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.psiK''_phiK''",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.phiK''_psiK''",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.psiK''Jac",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.det_psiK''Jac",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.leftJac",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "FourierSection2.SL2.rightJac",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.haar_left_jacobian",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "theorem",
+    "name": "FourierSection2.SL2.haar_right_jacobian",
+    "source_repo": "Fourier-ACVF",
+    "source_path": "section 2/FourierSection2/IwahoriGroups.lean",
+    "old_module": "FourierSection2.IwahoriGroups",
+    "new_module": "HilbertMathlib.Foundation.GroupTheory.IwahoriSL2"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicDuality.Section2.fixedSubalgebra",
+    "source_repo": "motivic-duality",
+    "source_path": "section 2/MotivicDualitySection2/EquivariantFrames.lean",
+    "old_module": "MotivicDualitySection2.EquivariantFrames",
+    "new_module": "HilbertMathlib.Foundation.Algebra.EquivariantFrames"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicDuality.Section2.HasCyclicWeight",
+    "source_repo": "motivic-duality",
+    "source_path": "section 2/MotivicDualitySection2/EquivariantFrames.lean",
+    "old_module": "MotivicDualitySection2.EquivariantFrames",
+    "new_module": "HilbertMathlib.Foundation.Algebra.EquivariantFrames"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section2.span_cyclicEigenvectors",
+    "source_repo": "motivic-duality",
+    "source_path": "section 2/MotivicDualitySection2/EquivariantFrames.lean",
+    "old_module": "MotivicDualitySection2.EquivariantFrames",
+    "new_module": "HilbertMathlib.Foundation.Algebra.EquivariantFrames"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section2.exists_eigenbasis_fiber",
+    "source_repo": "motivic-duality",
+    "source_path": "section 2/MotivicDualitySection2/EquivariantFrames.lean",
+    "old_module": "MotivicDualitySection2.EquivariantFrames",
+    "new_module": "HilbertMathlib.Foundation.Algebra.EquivariantFrames"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section2.exists_eigenframe",
+    "source_repo": "motivic-duality",
+    "source_path": "section 2/MotivicDualitySection2/EquivariantFrames.lean",
+    "old_module": "MotivicDualitySection2.EquivariantFrames",
+    "new_module": "HilbertMathlib.Foundation.Algebra.EquivariantFrames"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section3.topologicalKrullDim_le_of_open_neighborhood",
+    "source_repo": "motivic-duality",
+    "source_path": "section 3/MotivicDualitySection3/Dimension.lean",
+    "old_module": "MotivicDualitySection3.Dimension",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.SmoothDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section3.topologicalKrullDim_of_smooth",
+    "source_repo": "motivic-duality",
+    "source_path": "section 3/MotivicDualitySection3/Dimension.lean",
+    "old_module": "MotivicDualitySection3.Dimension",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.SmoothDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicDuality.Section3.topologicalKrullDim_lt_of_dense_compl",
+    "source_repo": "motivic-duality",
+    "source_path": "section 3/MotivicDualitySection3/Dimension.lean",
+    "old_module": "MotivicDualitySection3.Dimension",
+    "new_module": "HilbertMathlib.Foundation.AlgebraicGeometry.SmoothDimension"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.BaseChangeDimension.ringKrullDim_tensorProduct",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Poincare/BaseChangeDimension.lean",
+    "old_module": "MilnorSection3.Poincare.BaseChangeDimension",
+    "new_module": "HilbertMathlib.Foundation.FieldTheory.BaseChangeKrullDimension"
+  },
+  {
+    "kind": "abbrev",
+    "name": "MotivicMilnor.Section3.DaggerRing",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.daggerExpansion",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.expansion_algebraMap",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.expansion_mk'_iff",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.daggerExpansion_injective",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.mem_range_daggerExpansion_iff",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.hasLimit_C",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.hasLimit_mul",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.hasLimit_neg",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.DaggerFinite",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.mk'_mem_daggerFinite_iff",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.limitAtInfinity",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.limitAtInfinity_eq",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.limitAtInfinity_mk'",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.RealDagger.daggerOfHasLimit",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.expansion_daggerOfHasLimit",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealDagger.limitAtInfinity_daggerOfHasLimit",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.daggerMap",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.daggerExpansion_map",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.hasLimit_map",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "def",
+    "name": "MotivicMilnor.Section3.daggerFiniteMap",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.limitAtInfinity_map",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Zeta/RealDagger.lean",
+    "old_module": "MilnorSection3.Zeta.RealDagger",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.RationalSeriesLimit"
+  },
+  {
+    "kind": "theorem",
+    "name": "MotivicMilnor.Section3.RealPointDensity.exists_root_of_sign_change",
+    "source_repo": "motivic-integration-and-milnor",
+    "source_path": "section 3/MilnorSection3/Poincare/RealSignChange.lean",
+    "old_module": "MilnorSection3.Poincare.RealSignChange",
+    "new_module": "HilbertMathlib.Foundation.FieldTheory.RealClosedSignChange"
+  },
+  {
+    "kind": "def",
+    "name": "AllExponent.Section7.ratOpenSpan",
+    "source_repo": "Thom-Sebastiani-formula",
+    "source_path": "section 7/AllExponentSection7/ContactSimplicial.lean",
+    "old_module": "AllExponentSection7.ContactSimplicial",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.SimplicialConeSubdivision"
+  },
+  {
+    "kind": "theorem",
+    "name": "AllExponent.Section7.ratCone_subdivision",
+    "source_repo": "Thom-Sebastiani-formula",
+    "source_path": "section 7/AllExponentSection7/ContactSimplicial.lean",
+    "old_module": "AllExponentSection7.ContactSimplicial",
+    "new_module": "HilbertMathlib.Foundation.Polyhedra.SimplicialConeSubdivision"
   }
 ]
